@@ -1,0 +1,387 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+/* ===== HEADER (SCREEN 1) ===== */
+.header {
+    display: flex;
+    justify-content: flex-start;
+    padding: 30px;
+    background-color: white;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* ===== SUBMISSION CONTAINER (SCREEN 1) ===== */
+.submission-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 110px);
+    background-color: #a94444;
+    padding: 40px;
+}
+
+.submission-main {
+    display: flex;
+    gap: 80px;
+    max-width: 1400px;
+    width: 100%;
+    align-items: flex-start;
+    padding-top: 40px;
+}
+
+.submission-left {
+    flex: 0 0 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    color: white;
+}
+
+.submission-title {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.submission-info {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: black;
+}
+
+.submission-deadline {
+    font-size: 16px;
+    line-height: 1.6;
+    color: black;
+}
+
+.submission-right {
+    flex: 1;
+    min-width: 300px;
+}
+
+.submission-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-input {
+    padding: 12px 15px;
+    border: 2px solid white;
+    background-color: transparent;
+    color: white;
+    font-size: 14px;
+}
+
+.form-input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* ===== AWARDS SECTION (SCREEN 1) ===== */
+.awards-section {
+    border: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.awards-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: black;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.awards-subtitle {
+    font-size: 12px;
+    color: rgba(253, 252, 252, 0.8);
+    margin-bottom: 20px;
+}
+
+.award-item {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.award-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+/* Custom Checkbox Design */
+.award-checkbox input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 18px;
+    height: 18px;
+    border: 1px solid white; 
+    background-color: transparent; 
+    cursor: pointer;
+    position: relative;
+    display: inline-block;
+}
+
+/* The ✓ Checkmark Logic */
+.award-checkbox input[type="checkbox"]:checked::after {
+    content: '✓'; /* Adding the checkmark symbol */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white; /* White checkmark */
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.award-checkbox label {
+    cursor: pointer;
+    color: white;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.info-icon {
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    border: 1px solid white;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.award-textarea {
+    padding: 12px;
+    border: 2px solid white;
+    background-color: transparent;
+    color: #333;
+    font-size: 12px;
+    min-height: 70px;
+    resize: vertical;
+    font-family: Arial, sans-serif;
+}
+
+.award-textarea::placeholder {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* ===== SUBMISSION SUCCESS ===== */
+.submission-success {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px;
+    background-color: white;
+    margin-top: 30px;
+}
+
+.checkmark {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
+
+.success-text {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* ===== HEADER (SCREEN 2) ===== */
+.header-screen2 {
+    background-color: #922724; 
+    color: white;
+    padding: 60px 40px;
+    
+    clip-path: polygon(0 0, 100% 0, 100% 75%, 85% 100%, 0 100%);
+    
+    min-height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-family: sans-serif;
+}
+
+.header-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.header-text {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.header-title {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.header-subtitle {
+    font-size: 20px;
+    font-weight: normal;
+    color: black;
+    font-weight: bold;
+}
+
+.header-description {
+    font-size: 13px;
+    line-height: 1.6;
+    max-width: 900px;
+    margin-bottom: 15px;
+    color: white;
+}
+
+/* ===== AWARDS SECTION (SCREEN 2) ===== */
+.awards-container {
+    max-width: 1300px;
+    margin: auto;
+    padding: 40px 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.awards-section-screen2 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: 10px; 
+    font-size: 24px;
+    font-weight: bold;
+    color: #0c0c0c;
+    margin-bottom: 20px;
+}
+
+.title-icon {
+    width: 25px;  
+    height: auto;
+    display: block;
+}
+
+
+
+.clubs-grid {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.club-item {
+    flex: 0 1 calc(20% - 16px);
+    min-width: 120px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.club-logo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.club-name {
+    font-size: 13px;
+    color: #a94444;
+    text-align: center;
+    line-height: 1.4;
+    font-weight: 500;
+}
+
+.club-title {
+    color: #a94444;
+    font-weight: 600;
+}
+
+.club-subtitle {
+    color: black;
+    font-weight: 400;
+}
+
+
+.footer {
+    background-color: #922724; 
+    color: white;
+    text-align: left; 
+    padding: 60px 40px;
+    font-weight: bold;
+    font-family: sans-serif;
+    text-transform: uppercase;
+    
+    clip-path: polygon(0 0, 100% 0, 100% 75%, 85% 100%, 0 100%);
+    
+    position: relative;
+}
+
+.footer-title {
+    font-size: 32px;
+    font-weight: bold;
+    line-height: 1.4;
+    letter-spacing: 0.8px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .header-screen2 {
+        padding: 30px 20px;
+    }
+
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .clubs-grid {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .club-item {
+        flex: 0 1 45%;
+    }
+
+    .submission-main {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .submission-left {
+        flex: none;
+    }
+}
